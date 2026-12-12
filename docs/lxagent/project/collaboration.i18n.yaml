@@ -2,21 +2,24 @@
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/lxagent/project/collaboration.md
-/github-collaboration-and-device-handoff:
-  en: 42f21d1ae3e31e4c
-  zh: 89f2fedf4267cd77
-/github-collaboration-and-device-handoff/summary:
+/project-collaboration-github-and-device-handoff:
+  en: 228ee86d2d364cba
+  zh: f147c031b4dc7708
+/project-collaboration-github-and-device-handoff/summary:
   en: 5bf6a85667ffc8a7
   zh: 51630dbcf94c6dfb
-/github-collaboration-and-device-handoff/table-of-contents:
-  en: 23daa7c9894d5163
-  zh: 9f7b13066d657681
-/github-collaboration-and-device-handoff/upstream-and-team-repositories:
-  en: ecb78af37a17c5d8
-  zh: 914a4dc16f1ae22f
-/github-collaboration-and-device-handoff/daily-collaboration:
-  en: 9c5ea59bd9430823
-  zh: 6659f6d64cd6d2ce
-/github-collaboration-and-device-handoff/device-transfer-and-recovery:
+/project-collaboration-github-and-device-handoff/table-of-contents:
+  en: 38fe78b45808e043
+  zh: 0432bb4834226387
+/project-collaboration-github-and-device-handoff/specifications-and-change-approval:
+  en: bf7f28c0c39b6432
+  zh: 451195a3f3143a7a
+/project-collaboration-github-and-device-handoff/upstream-and-team-repositories:
+  en: fef72cd631650984
+  zh: f4b9555de5e034bd
+/project-collaboration-github-and-device-handoff/daily-collaboration:
+  en: 292ada6e796f7d70
+  zh: f4807ab735f20010
+/project-collaboration-github-and-device-handoff/device-transfer-and-recovery:
   en: edd556fe069fa8ff
   zh: ae834d7de4641b23

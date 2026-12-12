@@ -1,13 +1,13 @@
 # Bilingual-pair consistency record for cli-help.md (docs/i18n/README.md): per heading
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
-#   pnpm run verify-translation-pairing --write docs/cli-help.md
+#   pnpm run verify-translation-pairing --write docs/reference/cli-help.md
 /:
   en: d11ca88bdc409249
   zh: d11ca88bdc409249
 /dsh-cli-help:
   en: b7174eab3476579d
-  zh: 5ddab967320e3cff
+  zh: b4deea208c19dd34
 /dsh-cli-help/contents:
   en: 00308bcc6dc90afd
   zh: 16f7442b76686a02

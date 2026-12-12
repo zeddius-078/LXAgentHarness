@@ -1,10 +1,10 @@
 # Bilingual-pair consistency record for deepseek-llm-api-wire-extensions.md (docs/i18n/README.md): per heading
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
-#   pnpm run verify-translation-pairing --write docs/deepseek-llm-api-wire-extensions.md
+#   pnpm run verify-translation-pairing --write docs/reference/deepseek-llm-api-wire-extensions.md
 /official-deepseek-llm-api-wire-extensions:
-  en: 7fab7817fc4d114a
-  zh: aaa0a6b4a86faf78
+  en: c4b1a04ee99cb800
+  zh: 06f8d135d0e42a34
 /official-deepseek-llm-api-wire-extensions/wire-namespaces-and-versioning:
   en: f6d69bd4b762b76b
   zh: c07d19791211a3bc

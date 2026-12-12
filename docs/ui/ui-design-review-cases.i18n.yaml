@@ -1,13 +1,13 @@
 # Bilingual-pair consistency record for ui-design-review-cases.md (docs/i18n/README.md): per heading
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
-#   pnpm run verify-translation-pairing --write docs/ui-design-review-cases.md
+#   pnpm run verify-translation-pairing --write docs/ui/ui-design-review-cases.md
 /:
   en: 1da13fa1c536aa24
   zh: 52ef6218c8cea359
 /ui-design-principles-and-review-cases:
-  en: 4be954bceeeb7940
-  zh: d91f6595cd3e85f0
+  en: 3f1a47bb794074eb
+  zh: 6bdf321a5639102e
 /ui-design-principles-and-review-cases/summary:
   en: 75120a3fd02294c9
   zh: 498343d7b9b30e46
@@ -30,8 +30,8 @@
   en: 138392750105bf23
   zh: 2cf34065251d93df
 /ui-design-principles-and-review-cases/combine-the-applicable-standards-first:
-  en: fd2d0f3433eb7e20
-  zh: 2034723f45360e79
+  en: a6bbb2fd67f35b6c
+  zh: 1b19d4e8d03267c2
 /ui-design-principles-and-review-cases/choose-cases-that-expose-a-design-decision:
   en: f8b0f72251aa044f
   zh: a8b05ce5f3da4221
@@ -39,11 +39,11 @@
   en: 7b8a8bdc5acc11d6
   zh: 96820c11d2e61787
 /ui-design-principles-and-review-cases/1-alignment:
-  en: 0cc9d24851a11497
-  zh: f05bda4fcdf5deac
+  en: 5f825e10d277fd46
+  zh: bc73bc49911920fe
 /ui-design-principles-and-review-cases/1-alignment/text-metrics-and-unequal-content:
-  en: 14558eb00e9b4902
-  zh: 333b28dabfccbd6c
+  en: cf36f134c1ac7810
+  zh: 5537ada8ac210fd8
 /ui-design-principles-and-review-cases/1-alignment/example-a1-role-based-sidebar-alignment:
   en: 593b824ab3fc6474
   zh: 19692388cdf7da7d
@@ -66,8 +66,8 @@
   en: c5e9a409c13637bc
   zh: 37c915f187d6e9f7
 /ui-design-principles-and-review-cases/2-spatial-grouping:
-  en: 5a2aebab7e8ab498
-  zh: 46a18d4ddde7fccc
+  en: 4cf4243b289f6e99
+  zh: cd8198c9bbaf4333
 /ui-design-principles-and-review-cases/2-spatial-grouping/example-g1-separating-content-from-its-action-group:
   en: a4c0b1f1ad441155
   zh: 360ed71994a101a8
@@ -87,14 +87,14 @@
   en: 77bc7ec83d75ff29
   zh: caab9079ae3e416a
 /ui-design-principles-and-review-cases/2-spatial-grouping/composed-whitespace-and-responsive-grouping:
-  en: 47f8ea920c78c5be
-  zh: e64ab054666c3727
+  en: d14fa6f434b12589
+  zh: 10d2b0d1e6bfd735
 /ui-design-principles-and-review-cases/3-whole-page-density:
   en: 10fb29eddaac1951
   zh: e05636b47e860966
 /ui-design-principles-and-review-cases/4-information-hierarchy:
-  en: 7e86e6ff5cd55742
-  zh: 852a1bb0361134a6
+  en: 72d616eab88cb40c
+  zh: a4db8e0cdb2d1eb3
 /ui-design-principles-and-review-cases/4-information-hierarchy/example-c1-color-emphasis-within-one-information-unit:
   en: f64d746a9106c340
   zh: ce3fa91dad4d9ae2
@@ -108,8 +108,8 @@
   en: 7a49fdd5a601aa48
   zh: e2f9de0d5628a878
 /ui-design-principles-and-review-cases/7-icon-optics:
-  en: ff60eb03e9724e71
-  zh: 8df625c33f3fc3aa
+  en: 90aacd60e7f2a49c
+  zh: 6b4664c56dbf00b9
 /ui-design-principles-and-review-cases/7-icon-optics/example-o1-optical-alignment-of-different-icon-types:
   en: 3858a85bdf6ee111
   zh: 9c8242a594df069f
@@ -117,11 +117,11 @@
   en: 6f29eb80bfe3baf4
   zh: eb3161af01dd752e
 /ui-design-principles-and-review-cases/8-control-geometry-and-corner-relationships:
-  en: 262cfa8e7dfb969f
-  zh: 4987ad06db795885
+  en: a497497881d7fd58
+  zh: 2803b606bf95dc10
 /ui-design-principles-and-review-cases/8-control-geometry-and-corner-relationships/decide-geometry-in-this-order:
-  en: 26419c2cbae93712
-  zh: 0f72032f89169b75
+  en: ec48ac8f95b5e571
+  zh: c8dc0a3d9d9801ed
 /ui-design-principles-and-review-cases/8-control-geometry-and-corner-relationships/decide-geometry-in-this-order/fluent-the-split-button-notch-is-a-relationship-error:
   en: ac1410636b2683ae
   zh: c39f006a594cbc36
@@ -135,8 +135,8 @@
   en: 5137089b3644cfb5
   zh: e8b0da147f77a63e
 /ui-design-principles-and-review-cases/reproduce-and-compare:
-  en: ec1ff65e6e15cea6
-  zh: 9dc2344aadbbeea7
+  en: fe3c2f88a54994e2
+  zh: 8843236828ab16f0
 /ui-design-principles-and-review-cases/external-references-and-what-dsh-adopts:
   en: 274dcca699c277ed
   zh: ecf31d4082bbd309

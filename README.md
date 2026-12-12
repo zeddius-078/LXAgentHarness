@@ -16,7 +16,7 @@ Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://de
 
 DeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**
 
-Review the [safety notice](SAFETY.md) before running the project.
+Review the [safety notice](docs/policies/SAFETY.md) before running the project.
 
 ## Run
 

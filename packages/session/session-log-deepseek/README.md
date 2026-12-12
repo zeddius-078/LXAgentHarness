@@ -75,7 +75,7 @@ Direct requests without a live Session omit `dsh_session_log`. Normal agent, com
 <a id="subagent-headers"></a>
 ## Subagent headers
 
-The plugin registers `x-deepseek-harness-session-type` and `x-deepseek-harness-subagent-parent-session-id` through `ctx.deepseekLlmApiExtensions.registerHeader()`. When the request's live Session has `origin: subagent`, the first header is `subagent` and the second is the recorded `parentSession`, the subagent's direct creator, which need not be live. Root, forked, and side Sessions, direct requests, and stale Session ids send neither header. The registry omits a parent id that HTTP cannot carry verbatim and keeps the type header. `enabled` controls only the log field, so both headers are sent while upload is disabled. The [DeepSeek wire reference](../../../docs/deepseek-llm-api-wire-extensions.md) lists them with the other request headers.
+The plugin registers `x-deepseek-harness-session-type` and `x-deepseek-harness-subagent-parent-session-id` through `ctx.deepseekLlmApiExtensions.registerHeader()`. When the request's live Session has `origin: subagent`, the first header is `subagent` and the second is the recorded `parentSession`, the subagent's direct creator, which need not be live. Root, forked, and side Sessions, direct requests, and stale Session ids send neither header. The registry omits a parent id that HTTP cannot carry verbatim and keeps the type header. `enabled` controls only the log field, so both headers are sent while upload is disabled. The [DeepSeek wire reference](../../../docs/reference/deepseek-llm-api-wire-extensions.md) lists them with the other request headers.
 
 <a id="model-experience"></a>
 ## Model Experience

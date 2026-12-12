@@ -14,7 +14,7 @@ DSH 的所有公开 API 都处于预稳定（pre-stable）阶段：根目录 `AG
 
 ## Proposal
 
-源码中的稳定性标记是唯一输入。生成的 API 报告把标记转换为每次发布的带版本稳定 API 列表。版本单位是[能力 seam](../../../../docs/glossary.zh.md#capability-seam)。未标记的内容一律保持 unstable，因此可以逐个成员推进。
+源码中的稳定性标记是唯一输入。生成的 API 报告把标记转换为每次发布的带版本稳定 API 列表。版本单位是[能力 seam](../../../../docs/reference/glossary.zh.md#capability-seam)。未标记的内容一律保持 unstable，因此可以逐个成员推进。
 
 ### 稳定级别
 

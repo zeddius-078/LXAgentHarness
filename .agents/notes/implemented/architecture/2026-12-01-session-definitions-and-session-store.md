@@ -347,7 +347,7 @@ Two annotations follow the type that callers hold.
 
 `SessionStore` registers the `session` Typert lookup when `ctx.typert` is loaded. The registration names `@deepseek-ai/dsh-session#Session`, the interface, as the Host type and `@deepseek-ai/dsh-session/types#SessionId` as the wire type, and resolves an id through `ctx.sessions.get`.
 
-`ctx.sessions` is typed by an interface and not by an abstract Cordis `Service`. The [glossary](../../../../docs/glossary.md) requires a class for the Service Definition of a capability seam, which is a capability with interchangeable providers. `ctx.sessions` has one provider. A class in the definition package would make that package depend on Cordis at run time and carry the identity of a service that it does not provide.
+`ctx.sessions` is typed by an interface and not by an abstract Cordis `Service`. The [glossary](../../../../docs/reference/glossary.md) requires a class for the Service Definition of a capability seam, which is a capability with interchangeable providers. `ctx.sessions` has one provider. A class in the definition package would make that package depend on Cordis at run time and carry the identity of a service that it does not provide.
 
 ## What the Session Store imports
 

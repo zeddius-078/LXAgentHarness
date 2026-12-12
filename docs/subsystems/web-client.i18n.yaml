@@ -3,8 +3,8 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/subsystems/web-client.md
 /web-client-architecture:
-  en: 4936655bc5d3ba5b
-  zh: 062419330dea65b3
+  en: 0ad007377355933d
+  zh: 992e8c88b6fa1773
 /web-client-architecture/layers-and-ownership:
   en: c0454bca818f86ee
   zh: 427582150fd3b976
@@ -12,8 +12,8 @@
   en: 6dd778eca85ec769
   zh: b88e3713a37cc0cf
 /web-client-architecture/remote-communication:
-  en: 426b09164210b77a
-  zh: ce576099ee668984
+  en: a1a6c477ad6c7f23
+  zh: b35880c2318bef6a
 /web-client-architecture/client-models:
   en: 13be17c2a2790ae9
   zh: f5af715d0ae222be
@@ -45,5 +45,5 @@
   en: 993e0b409439b15c
   zh: f7785bea2e8f5b00
 /web-client-architecture/package-boundaries:
-  en: 75c392caf499497b
-  zh: 4f2ade32512363b6
+  en: 692dde2e4efccc65
+  zh: 0c155c3ce0dc6215

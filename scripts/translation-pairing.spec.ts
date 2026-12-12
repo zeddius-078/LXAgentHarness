@@ -135,7 +135,7 @@ describe('translation pairing manifest', () => {
 
 describe('translation pairing switchers', () => {
   it('exempts only paired generated English sources from reciprocal switchers', () => {
-    expect(requiresSourceLanguageSwitcher('docs/cli-help.md')).toBe(false)
+    expect(requiresSourceLanguageSwitcher('docs/reference/cli-help.md')).toBe(false)
     expect(requiresSourceLanguageSwitcher('docs/config-catalog.md')).toBe(false)
     expect(requiresSourceLanguageSwitcher('docs/cordis-api/context.md')).toBe(false)
     expect(requiresSourceLanguageSwitcher('docs/cordis-api/inherited.md')).toBe(false)
@@ -380,6 +380,12 @@ describe('translation scope discovery', () => {
     'SAFETY.md',
     'SAFETY.zh.md',
     'SAFETY.i18n.yaml',
+    'docs/policies/BRAND_GUIDELINES.md',
+    'docs/policies/BRAND_GUIDELINES.zh.md',
+    'docs/policies/BRAND_GUIDELINES.i18n.yaml',
+    'docs/policies/SAFETY.md',
+    'docs/policies/SAFETY.zh.md',
+    'docs/policies/SAFETY.i18n.yaml',
     'apps/cli/README.md',
     'future/subtree/readme.md',
     'packages/example/README.zh.md',

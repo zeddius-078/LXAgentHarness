@@ -11,12 +11,15 @@ Keep product source, test inputs, test outputs and distribution files in separat
 - [Directory ownership](#ownership)
 - [Allowed dependencies](#dependencies)
 - [Local isolation and relocation](#local)
+- [Pre-push directory checks](#pre-push)
 - [Handoff and diagnosis](#handoff)
 
 <a id="ownership"></a>
 ## Directory ownership
 
-Keep entry points, licenses, contributor rules and tool configuration at the root. Put new workspace documents under [`docs/lxagent/`](../README.md). Preserve upstream paths for DSH references, generated catalogs and site mappings. Before moving files, check scripts, workspace patterns, site entries and bilingual links. Refresh pairing records after the move.
+Keep entry points, licenses, contributor rules and configuration that tools locate by convention at the root. Keep the default test entry and shared helper there. Place specialized test configurations under `config/vitest/` and benchmark instructions under `benchmarks/`. Prefer the test commands in [package.json](../../../package.json). When invoking Vitest directly, use the new path from the repository root, for example `pnpm exec vitest list --config config/vitest/vitest.web.config.ts --filesOnly`.
+
+Keep workspace documents under [`docs/lxagent/`](../README.md). Put DSH branding and safety rules in `docs/policies/`, command, terminology and protocol references in `docs/reference/`, and UI geometry and review cases in `docs/ui/`. Preserve paths referenced by frozen records and required generator inputs. Check references, workspace patterns, site entries and generators before a move. Refresh bilingual records and verify public routes afterward.
 
 Keep personal launchers, environment checks and study notes in the ignored root `.local/` directory. Document shared setup steps in versioned development instructions. Builds, tests and releases must work without `.local/`. Keep test output and private knowledge stores elsewhere.
 
@@ -51,6 +54,20 @@ Check three distinct uses of test inputs before moving or excluding files.
 Run manual experiments, trial imports and installer checks against disposable copies outside the source checkout. Give each run its own working directory, user data, test project and logs. Use a dedicated test file or board for Pixso writes and a separate sample library for knowledge indexing. Never point cleanup at a project root, personal library or shared output directory.
 
 Use relative paths for repository files and the [project binding rules](../product/design-workspace.md#migration) for external assets. Keep the pnpm store, local SDK paths and signing credentials in machine configuration. A personal launcher must not be the only source of a required build step. Check both Git tracking and the package file list because [ignore rules](../../../.gitignore) alone do not determine what ships.
+
+<a id="pre-push"></a>
+## Pre-push directory checks
+
+Record the base and outgoing revision before each push. If any check fails or lacks evidence, stop the push, resolve placement and check again. Editor filters and Git ignore rules cannot establish directory hygiene.
+
+| Scope | Check and acceptance criteria |
+|---|---|
+| Local checkout | Inspect pending changes with `git status --short --untracked-files=all`. Separately list actual root and `docs/` entries, including hidden files. Keep personal tools in `.local/` and trial copies and stray test output outside the source tree. Retain tool caches in designated locations. |
+| Outgoing revision | Inspect both levels with `git ls-tree --name-only HEAD` and `git ls-tree --name-only HEAD:docs`. Review changes since the common base with `git diff --name-status <base>...HEAD`. For initial delivery also inspect `git ls-tree -r --name-only HEAD`. Resolve unrelated histories through [repository setup](collaboration.md#remotes) first. |
+| Root and documentation | Justify each new root file by its tool or project entry point. Keep workspace material under `docs/lxagent/` and reachable from the [index](../README.md). Keep notes, duplicate drafts, screenshots and installers off both top levels. Refresh bilingual records and run `pnpm run doc-sync`. |
+| Build and tests | Check fixed inputs, source and test outputs against [directory ownership](#ownership). Inspect changes for machine paths and credentials. Before initial delivery or changes to build dependency paths, check out the local candidate separately, install with a frozen lockfile and run `pnpm run build`. Verify independence from uncommitted files. |
+
+These commands assume the outgoing revision is `HEAD`. Replace `<base>` with the verified base. Record how pending changes were handled, the results and the outgoing commit ID. Recheck if the revision changes.
 
 <a id="handoff"></a>
 ## Handoff and diagnosis

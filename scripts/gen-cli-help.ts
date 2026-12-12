@@ -15,7 +15,7 @@ import { parseTranslationPairingManifest, translationPairSourcePredicate } from 
 import { defaultParallelism } from './parallelism.ts'
 
 const root = resolve(import.meta.dirname, '..')
-const paths = translationPairPaths('docs/cli-help.md')
+const paths = translationPairPaths('docs/reference/cli-help.md')
 const execFileAsync = promisify(execFile)
 
 /** Complete help text and the immediate subcommands it advertises. */

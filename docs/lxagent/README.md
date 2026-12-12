@@ -30,9 +30,12 @@ Start with the [design workspace requirements](product/design-workspace.md) to r
 | Where do source, tests and outputs belong? What must a fresh checkout contain? | [Directory management and build handoff](project/directory-management.md) |
 | How does the application start and load plugins? | [Architecture](../architecture.md) · [Cordis primer](../cordis-primer.md) · [Graph atlas](../graph-atlas.md) |
 | Where do views get their data? | [Web client](../subsystems/web-client.md) · [Slots](../subsystems/slots.md) · [Conversation](../subsystems/conversation.md) |
-| Where do designers check controls and styling? | [Client packages](../../packages/client/README.md) · [Styling](../web-styling.md) · [Radii](../ui-radius.md) · [Review cases](../ui-design-review-cases.md) |
+| Where do designers check controls and styling? | [Client packages](../../packages/client/README.md) · [Styling](../web-styling.md) · [Radii](../ui/ui-radius.md) · [Review cases](../ui/ui-design-review-cases.md) |
 | Which tools and settings are available? | [Subsystems](../subsystems/README.md) · [Tools](../tool-catalog.md) · [Configuration](../config-catalog.md) · [MCP](../../packages/mcp/README.md) |
 | How do I develop, check and package the application? | [Development](../development.md) · [Testing](../testing.md) · [Desktop packaging](../../apps/desktop/packaging/README.md) |
+| Where are the branding and safety rules? | [Brand guidelines](../policies/BRAND_GUIDELINES.md) · [Safety](../policies/SAFETY.md) |
+| Where can I look up commands, terms and protocols? | [CLI help](../reference/cli-help.md) · [Glossary](../reference/glossary.md) · [API gateway](../reference/api-gateway.md) · [Model protocol extensions](../reference/deepseek-llm-api-wire-extensions.md) |
+| How do I prepare independent benchmark tasks? | [Benchmark instructions](../../benchmarks/BENCHMARK.md) |
 
 <a id="ownership"></a>
 ## Choose a location
@@ -46,7 +49,7 @@ Paths below are relative to the repository root. Maintain each rule in one place
 | Individual module requirements | The relevant PRD under `docs/lxagent/product/` | Maintain interactions, data ownership, open questions and acceptance scenarios in place. Preserve module and scenario IDs. |
 | Project management, planning and progress | `docs/lxagent/project/` | Record scope, related modules, progress, evidence and next steps for cross-module milestones. Keep engineering layout and handoff rules in [directory management](project/directory-management.md). |
 | Custom architecture and design system | `docs/lxagent/architecture/` and `docs/lxagent/design-system/` | Maintain workspace and DSH responsibilities, technical checks, token mappings and component handoff requirements. |
-| Current DSH behavior and development rules | [Architecture](../architecture.md), [subsystems](../subsystems/README.md), package READMEs and [development](../development.md) | Update the relevant reference with implementation changes. Preserve upstream paths and follow the [documentation tiers](../AGENTS.md). |
+| Current DSH behavior and development rules | [Architecture](../architecture.md), [subsystems](../subsystems/README.md), package READMEs and [development](../development.md) | Update the relevant reference with implementation changes. Keep published URLs stable and follow the [documentation tiers](../AGENTS.md). |
 | Generated references | [Graph atlas](../graph-atlas.md) and generator instructions in each catalog | Update inputs and run the relevant generator. Edit only manually maintained sections of hybrid pages. |
 
 Keep personal conversations, private originals and unreviewed designs in authorized local libraries. Include only shareable rules, examples and revision references in product documentation. Separate fixtures, captured screenshots, logs and build outputs according to [directory ownership](project/directory-management.md#ownership).

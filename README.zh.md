@@ -16,7 +16,7 @@ DeepSeek Harness（`dsh`）是由 [DeepSeek AI](https://deepseek.com) 开发的�
 
 DeepSeek Harness 处于 _开发者预览_ 阶段，正在快速迭代。**未来将出现破坏兼容性的变更。**
 
-运行本项目前，请阅读[安全说明](SAFETY.zh.md)。
+运行本项目前，请阅读[安全说明](docs/policies/SAFETY.zh.md)。
 
 <a id="run"></a>
 

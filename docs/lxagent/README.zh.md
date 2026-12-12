@@ -30,9 +30,12 @@ description: "查找设计协作工作台需求、Harness 架构、实现参考�
 | 源码、测试与产物分别放在哪里？换机检出必须带什么？ | [目录管理与构建交接](project/directory-management.zh.md) |
 | 应用如何启动并装配插件？ | [架构](../architecture.zh.md) · [Cordis 入门](../cordis-primer.zh.md) · [文档图索引](../graph-atlas.zh.md) |
 | 界面如何获取数据并组合？ | [Web 客户端](../subsystems/web-client.zh.md) · [插槽](../subsystems/slots.zh.md) · [对话](../subsystems/conversation.zh.md) |
-| 在哪里查组件和视觉规范？ | [客户端包](../../packages/client/README.zh.md) · [样式](../web-styling.zh.md) · [圆角](../ui-radius.zh.md) · [评审案例](../ui-design-review-cases.zh.md) |
+| 在哪里查组件和视觉规范？ | [客户端包](../../packages/client/README.zh.md) · [样式](../web-styling.zh.md) · [圆角](../ui/ui-radius.zh.md) · [评审案例](../ui/ui-design-review-cases.zh.md) |
 | 有哪些工具与配置？ | [子系统](../subsystems/README.zh.md) · [工具目录](../tool-catalog.zh.md) · [配置目录](../config-catalog.zh.md) · [MCP](../../packages/mcp/README.zh.md) |
 | 如何开发、检查与打包？ | [开发指南](../development.zh.md) · [测试策略](../testing.zh.md) · [桌面端打包](../../apps/desktop/packaging/README.zh.md) |
+| 品牌素材和安全要求在哪里？ | [品牌使用规范](../policies/BRAND_GUIDELINES.zh.md) · [安全说明](../policies/SAFETY.zh.md) |
+| 怎样查命令、术语和协议？ | [命令行](../reference/cli-help.zh.md) · [术语](../reference/glossary.zh.md) · [API 网关](../reference/api-gateway.zh.md) · [模型协议扩展](../reference/deepseek-llm-api-wire-extensions.zh.md) |
+| 如何准备独立基准任务？ | [基准任务说明](../../benchmarks/BENCHMARK.md) |
 
 <a id="ownership"></a>
 ## 选择归档位置
@@ -46,7 +49,7 @@ description: "查找设计协作工作台需求、Harness 架构、实现参考�
 | 单个模块的需求 | `docs/lxagent/product/` 下对应的模块 PRD | 在原页维护交互、数据归属、待评审项与验收场景。沿用模块编号和场景编号。 |
 | 项目管理、规划与进展 | `docs/lxagent/project/` | 跨模块里程碑按范围、关联模块、当前进展、验证依据与下一步记录。工程目录与交接规则归[目录管理](project/directory-management.zh.md)。 |
 | 定制架构和设计系统 | `docs/lxagent/architecture/` 与 `docs/lxagent/design-system/` | 维护业务与 DSH 的职责分工、技术验证、令牌映射及组件交付要求。 |
-| DSH 当前能力与开发规范 | [架构](../architecture.zh.md)、[子系统](../subsystems/README.zh.md)、所属包 README 和[开发指南](../development.zh.md) | 实现变化时更新对应说明。保留上游目录结构，按[文档分层](../AGENTS.md)选择维护位置。 |
+| DSH 当前能力与开发规范 | [架构](../architecture.zh.md)、[子系统](../subsystems/README.zh.md)、所属包 README 和[开发指南](../development.zh.md) | 实现变化时更新对应说明。保留已发布的页面地址，按[文档分层](../AGENTS.md)选择维护位置。 |
 | 自动生成的参考资料 | [文档图索引](../graph-atlas.zh.md)及各目录的生成说明 | 修改输入并运行对应生成器。混合页面只手改人工维护区域。 |
 
 个人会话、私有知识原件和未审核的设计稿留在获准的本地资料库。产品文档只记录可共享的规则、示例与版本引用。测试样例、实测截图、日志和构建产物按[目录归属](project/directory-management.zh.md#ownership)分别存放。

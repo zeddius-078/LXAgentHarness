@@ -9,17 +9,20 @@
   en: d3cafb318ce20556
   zh: 6227cb50cbac52fe
 /directory-management-and-build-handoff/table-of-contents:
-  en: 6b3cbce84ac8c1ed
-  zh: 92ace700534582e9
+  en: e36a597306583397
+  zh: 704faff88a58b2a9
 /directory-management-and-build-handoff/directory-ownership:
-  en: 569dd296561954ba
-  zh: cca1dc545e8290c8
+  en: a2175f3f7216783f
+  zh: a8ab1c9eb8ff14ac
 /directory-management-and-build-handoff/allowed-dependencies:
   en: aaaf041be7be00e5
   zh: 5debf14a85a5ff6b
 /directory-management-and-build-handoff/local-isolation-and-relocation:
-  en: c6692734d2036f5b
-  zh: b41b217aebdb8225
+  en: b959911f3a358a22
+  zh: 56efc4b3ff35b17d
+/directory-management-and-build-handoff/pre-push-directory-checks:
+  en: 993e6f5757d83e7d
+  zh: 56c30f2c8a5bec5d
 /directory-management-and-build-handoff/handoff-and-diagnosis:
   en: b73f28e0d870ad44
   zh: 87d50e9b7651c61f

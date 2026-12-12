@@ -14,7 +14,7 @@ The policy must start from this state. Contributors must not have to classify ev
 
 ## Proposal
 
-Stability markers in source are the only input. A generated API report turns them into a versioned list of stable APIs for each release. The unit of versioning is the [capability seam](../../../../docs/glossary.md#capability-seam). Anything not marked stays unstable, so adoption proceeds one member at a time.
+Stability markers in source are the only input. A generated API report turns them into a versioned list of stable APIs for each release. The unit of versioning is the [capability seam](../../../../docs/reference/glossary.md#capability-seam). Anything not marked stays unstable, so adoption proceeds one member at a time.
 
 ### Stability levels
 

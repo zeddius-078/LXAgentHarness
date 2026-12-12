@@ -1,4 +1,4 @@
-/* Created-task cards follow the file-card treatment in docs/ui-radius.md. */
+/* Created-task cards follow the file-card treatment in docs/ui/ui-radius.md. */
 
 .card {
   --card-fill: var(--dsw-alias-card-fill);

@@ -1,10 +1,10 @@
 # Bilingual-pair consistency record for glossary.md (docs/i18n/README.md): per heading
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
-#   pnpm run verify-translation-pairing --write docs/glossary.md
+#   pnpm run verify-translation-pairing --write docs/reference/glossary.md
 /glossary:
-  en: 9b364904616b2266
-  zh: 934b9d189a4f34a2
+  en: 3058ba805fc93ffa
+  zh: b476593b0e5b3710
 /glossary/capability-seam:
   en: 18eea8301b73be7e
   zh: 50f1adf512543a7e

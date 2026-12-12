@@ -547,7 +547,7 @@ The review rule's home is the "`@Remote` marks capability methods" section of [R
 
 | Document | Content |
 |---|---|
-| [`docs/subsystems/typert.md`](../../../../docs/subsystems/typert.md), [`docs/api-gateway.md`](../../../../docs/api-gateway.md) | `PeerScope`, `RemoteInvocation`, `InvokeRemoteRequest`, explicit Peers, `resources` on `@Remote`, and the access-check order |
+| [`docs/subsystems/typert.md`](../../../../docs/subsystems/typert.md), [`docs/reference/api-gateway.md`](../../../../docs/reference/api-gateway.md) | `PeerScope`, `RemoteInvocation`, `InvokeRemoteRequest`, explicit Peers, `resources` on `@Remote`, and the access-check order |
 | READMEs of connection, gateway, typert-protocol, typert-registry, api-remotes, remote-access, session-controller, workspace-controller, ui-session, ui-workspace, ui-slots, and client-test-runtime | Peer / `browserPeer` in place of the operator; the remote-access role, binding, and policy contract; access hooks |
 
 ### Out of scope and future work

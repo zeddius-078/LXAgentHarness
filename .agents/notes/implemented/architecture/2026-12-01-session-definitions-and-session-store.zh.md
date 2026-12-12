@@ -350,7 +350,7 @@ Session Store 只有一个入口，即它的根入口。它与服务包的惯例
 
 `ctx.typert` 加载后，`SessionStore` 注册 `session` Typert 查找。该注册把接口 `@deepseek-ai/dsh-session#Session` 指定为 Host 类型，把 `@deepseek-ai/dsh-session/types#SessionId` 指定为协议类型，并通过 `ctx.sessions.get` 解析 id。
 
-`ctx.sessions` 的类型是一个接口，而不是抽象的 Cordis `Service`。[术语表](../../../../docs/glossary.zh.md)要求能力 seam 的 Service Definition 是一个类；能力 seam 指拥有可互换提供方的能力。`ctx.sessions` 只有一个提供方。若在定义包中放一个类，该包就会在运行时依赖 Cordis，并承载一个它并不提供的服务的身份。
+`ctx.sessions` 的类型是一个接口，而不是抽象的 Cordis `Service`。[术语表](../../../../docs/reference/glossary.zh.md)要求能力 seam 的 Service Definition 是一个类；能力 seam 指拥有可互换提供方的能力。`ctx.sessions` 只有一个提供方。若在定义包中放一个类，该包就会在运行时依赖 Cordis，并承载一个它并不提供的服务的身份。
 
 <a id="what-the-session-store-imports"></a>
 ## Session Store 导入的内容

@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for project-knowledge.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/project-knowledge.md
+/project-knowledge-management-requirements:
+  en: 25b4cba8ba3ce97f
+  zh: 7ba98849f39b05a2
+/project-knowledge-management-requirements/summary:
+  en: 3f21118dc2608359
+  zh: 5a27738006df0ac9
+/project-knowledge-management-requirements/table-of-contents:
+  en: c819b324781ac149
+  zh: 009db7456f489990
+/project-knowledge-management-requirements/management-page-and-conversation-panel:
+  en: 8c0c74a36c417645
+  zh: 6e6c0f3070f99f93
+/project-knowledge-management-requirements/capture-from-selected-conversations:
+  en: 4ca74222d0d1e926
+  zh: bf952e54446f9610
+/project-knowledge-management-requirements/capture-from-selected-conversations/proposed-workflow:
+  en: 82d7429533dffe7e
+  zh: 64d1bd7b8fa5a7c4
+/project-knowledge-management-requirements/capturing-skills-and-agent-memory:
+  en: dc04414a6ddb7b48
+  zh: da173c1447dde725
+/project-knowledge-management-requirements/entries-versions-and-citations:
+  en: 5b764b4d48978c79
+  zh: da1ab541570160e7
+/project-knowledge-management-requirements/entries-versions-and-citations/locating-the-four-collections:
+  en: 9a5d738acea88002
+  zh: d54e3536615668ac
+/project-knowledge-management-requirements/agentknowledge-integration-and-publication:
+  en: fee88d477c7fe494
+  zh: e4613a5e0d18a0b5
+/project-knowledge-management-requirements/evidence-across-conversations:
+  en: 4b5706a0fa9de60e
+  zh: 46eddd0c673c3cbb
+/project-knowledge-management-requirements/knowledge-service:
+  en: d1b9fb726cc00632
+  zh: 972eb65e871e94ec
+/project-knowledge-management-requirements/interaction-and-acceptance:
+  en: 9542e4769a28272a
+  zh: 012f0f5f557b1eab
+/project-knowledge-management-requirements/data-ownership-and-open-questions:
+  en: 64ee4778a180712a
+  zh: e95ca9147a0c85ed

@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/architecture/README.md
+/:
+  en: 73f28cdf07f455c5
+  zh: ccc29cbbaf311214
+/design-workspace-architecture-proposal:
+  en: df49eca0f7047478
+  zh: 4657654a32dabd5a
+/design-workspace-architecture-proposal/summary:
+  en: c8f2e04689794d2c
+  zh: 1016ed21337a01d1
+/design-workspace-architecture-proposal/table-of-contents:
+  en: 1916da8ceaf70c5d
+  zh: 56687876c0cd7817
+/design-workspace-architecture-proposal/client-and-host-responsibilities:
+  en: a44025766dd91b3b
+  zh: 4c1a9629ec118231
+/design-workspace-architecture-proposal/capabilities-and-data-ownership:
+  en: 514010644d5c5e2c
+  zh: 6e26bb23386f626c
+/design-workspace-architecture-proposal/operation-order:
+  en: 5105e74fbf7c79ae
+  zh: 32a93886c8781b6f
+/design-workspace-architecture-proposal/skill-and-memory-capture-and-reuse:
+  en: 1ecb19d7f004d401
+  zh: 5cf1af49a024cd76
+/design-workspace-architecture-proposal/verification-and-rollback:
+  en: ac40a906fba7dc6c
+  zh: 6a0a7892b686c807

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for settings-mode.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/settings-mode.md
+/settings-mode-requirements:
+  en: ca671ab1673e17a7
+  zh: 3e517f0f7f61cb81
+/settings-mode-requirements/summary:
+  en: da1ee8a3105706ec
+  zh: c03c01f5c1f5e0f5
+/settings-mode-requirements/table-of-contents:
+  en: 8b4653cd349625a8
+  zh: 0eeb56764f39a781
+/settings-mode-requirements/interaction-and-acceptance:
+  en: da1d63dedd1e7208
+  zh: 900c03e52ec3304a
+/settings-mode-requirements/data-ownership-and-open-questions:
+  en: d24bd4c4dc14166c
+  zh: 70c3e6e80da616ef

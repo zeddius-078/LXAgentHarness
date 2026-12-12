@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for mcp-connectors.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/mcp-connectors.md
+/mcp-connectors-and-pixso-collaboration-requirements:
+  en: b7bedda207239861
+  zh: 5a406cebde61d44e
+/mcp-connectors-and-pixso-collaboration-requirements/summary:
+  en: 5915e5c40ecc70d1
+  zh: f534d0a2c61e2d00
+/mcp-connectors-and-pixso-collaboration-requirements/table-of-contents:
+  en: 8b4653cd349625a8
+  zh: 0eeb56764f39a781
+/mcp-connectors-and-pixso-collaboration-requirements/interaction-and-acceptance:
+  en: 5aa4f3acb67fe58a
+  zh: b7f9e586a1b9d4d4
+/mcp-connectors-and-pixso-collaboration-requirements/data-ownership-and-open-questions:
+  en: b97b6930aeffb927
+  zh: f12220d7d7e0d466

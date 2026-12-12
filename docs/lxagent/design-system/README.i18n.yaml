@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/design-system/README.md
+/:
+  en: 6e6570370b389b22
+  zh: 5869c4a14192e31a
+/workspace-design-system-framework:
+  en: 7e3b1c67e3c20eb1
+  zh: 1bcfd9bd40563181
+/workspace-design-system-framework/summary:
+  en: 7b48d1c49a2ee01d
+  zh: 03969112093b6c65
+/workspace-design-system-framework/table-of-contents:
+  en: 314badb37e1cdc98
+  zh: 448ea6e790c488c2
+/workspace-design-system-framework/tokens-and-themes:
+  en: e1a446df9a21b2ba
+  zh: 487d3d79f9040d40
+/workspace-design-system-framework/first-components:
+  en: 9c4b11a70f8a50ee
+  zh: c409d09214f25ff4
+/workspace-design-system-framework/first-components/component-replacement-review:
+  en: c24e4b25145a9386
+  zh: 372a43c873440b8d
+/workspace-design-system-framework/design-handoff-and-acceptance:
+  en: 1e4080ce2a9a0e84
+  zh: 45a7d48b6381fe7d

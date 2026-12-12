@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for roadmap.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/project/roadmap.md
+/workspace-roadmap:
+  en: ff5d66ca052461bb
+  zh: 2caca8aff61c8f2c
+/workspace-roadmap/summary:
+  en: 1589e62ec5b8a657
+  zh: 862dc4da743ff13d
+/workspace-roadmap/table-of-contents:
+  en: 7768ce0309883d82
+  zh: 4cdef5c4b413545e
+/workspace-roadmap/milestones:
+  en: 383f76e5f66b1a96
+  zh: ea53fd69b9dc6124
+/workspace-roadmap/first-review:
+  en: cae65b858152503b
+  zh: 65b1298c7c208c4c

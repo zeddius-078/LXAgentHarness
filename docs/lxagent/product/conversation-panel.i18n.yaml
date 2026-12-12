@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for conversation-panel.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/conversation-panel.md
+/conversation-panel-requirements:
+  en: 16f2013e1d6b1245
+  zh: b7281938fead142d
+/conversation-panel-requirements/summary:
+  en: 4baec4792e832421
+  zh: e1efee72d8e34023
+/conversation-panel-requirements/table-of-contents:
+  en: a688f4da26059f4a
+  zh: 18068f60936d1509
+/conversation-panel-requirements/open-and-return:
+  en: e31d8733ac9357ac
+  zh: 65c9503b5bb05e3b
+/conversation-panel-requirements/project-summary:
+  en: fddbbd47dc419964
+  zh: 80c13bdf5a433cec
+/conversation-panel-requirements/search-and-cite:
+  en: f12653eeae053ac6
+  zh: 332f4b547f55c3a4
+/conversation-panel-requirements/ownership-and-recovery:
+  en: 415ba37d438c484c
+  zh: ea2828dac3714a1e
+/conversation-panel-requirements/acceptance-and-backlog:
+  en: d87920459acca386
+  zh: eafb8cdfaa0f5707

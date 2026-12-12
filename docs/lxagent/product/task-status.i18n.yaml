@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for task-status.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/task-status.md
+/task-execution-and-reminders-requirements:
+  en: 8330ae8369a03bf0
+  zh: 737c327201a2bf89
+/task-execution-and-reminders-requirements/summary:
+  en: e242a831e508841c
+  zh: ee555e3e60372236
+/task-execution-and-reminders-requirements/table-of-contents:
+  en: 9c1c48b5c3c26420
+  zh: 9b8b8ac4055da3fb
+/task-execution-and-reminders-requirements/task-service:
+  en: bfa873dd07143f0d
+  zh: 0cc6031bb39a82ad
+/task-execution-and-reminders-requirements/interaction-and-acceptance:
+  en: 963c95acf748d885
+  zh: 611234aa438bd2af
+/task-execution-and-reminders-requirements/data-ownership-and-open-questions:
+  en: 60b5e528079df286
+  zh: 758fc9f08885a3ff

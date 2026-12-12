@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/README.md
+/:
+  en: b7538fbc14247551
+  zh: eff4fbfc103141a4
+/lxagentharness-project-documentation:
+  en: cc9c46d735926766
+  zh: 3870a17980daa323
+/lxagentharness-project-documentation/summary:
+  en: a026aa7cccaba48e
+  zh: c15fc79e240ae239
+/lxagentharness-project-documentation/table-of-contents:
+  en: 9c5ce106c702569a
+  zh: 694d96ba29002708
+/lxagentharness-project-documentation/find-a-reference:
+  en: 227f1c03e91e5616
+  zh: d4e3b8d0a3af2133
+/lxagentharness-project-documentation/choose-a-location:
+  en: 50165b1b79f82045
+  zh: fadf7008a4c0309a
+/lxagentharness-project-documentation/maintain-the-documentation:
+  en: b3687b1d96a29bb6
+  zh: 9d49d59350405f98
+/lxagentharness-project-documentation/check-the-handoff:
+  en: 260b46b4d7d93da8
+  zh: e09efc355b117aff

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for local-migration.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/local-migration.md
+/local-data-and-migration-across-devices-requirements:
+  en: c18819a88dc0d636
+  zh: 219343657bb6cb36
+/local-data-and-migration-across-devices-requirements/summary:
+  en: dd5adc43fa240d35
+  zh: a3abf609b2a1a49e
+/local-data-and-migration-across-devices-requirements/table-of-contents:
+  en: 8b4653cd349625a8
+  zh: 0eeb56764f39a781
+/local-data-and-migration-across-devices-requirements/interaction-and-acceptance:
+  en: fb5cbd1fde433307
+  zh: f0b23b0aa71ce8ac
+/local-data-and-migration-across-devices-requirements/data-ownership-and-open-questions:
+  en: 75ec56a64e983a00
+  zh: 3fa1dcf0431c6c0d

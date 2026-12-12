@@ -2,6 +2,10 @@
 
 [English](README.md) | 中文
 
+**LXAgentHarness 设计协作工作台** · [文档导航](docs/lxagent/README.zh.md) · [产品需求](docs/lxagent/product/design-workspace.zh.md) · [目录管理与构建交接](docs/lxagent/project/directory-management.zh.md)
+
+工作台处于需求评审阶段。下文介绍当前可运行的 DSH 基座。
+
 DeepSeek Harness（`dsh`）是由 [DeepSeek AI](https://deepseek.com) 开发的开源 agent harness（智能体框架）。
 
 它构建于**一切皆插件**的架构之上，由 [Cordis](https://github.com/cordiverse/cordis) 驱动，其设计参见论文 [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512)。

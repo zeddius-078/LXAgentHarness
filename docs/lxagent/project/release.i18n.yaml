@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for release.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/project/release.md
+/workspace-build-and-release-strategy:
+  en: e7fc9af13b73b7e9
+  zh: e0a0655e2e29aea4
+/workspace-build-and-release-strategy/summary:
+  en: cb0feb7bda290ee0
+  zh: 6ed7c43fac93209d
+/workspace-build-and-release-strategy/table-of-contents:
+  en: 3f7379216d816b41
+  zh: dd5c855157faa69a
+/workspace-build-and-release-strategy/development-and-device-builds:
+  en: 31dddc4124a47671
+  zh: 607a65918eeb7b0e
+/workspace-build-and-release-strategy/delivery-and-recovery:
+  en: d712062827fdb784
+  zh: 639fbb0bfe6b6096

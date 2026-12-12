@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for home-conversation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/home-conversation.md
+/home-and-conversation-input-requirements:
+  en: d40610f1e91ef3d2
+  zh: 64750bd41f4c3b78
+/home-and-conversation-input-requirements/summary:
+  en: d1b5348d2ed785ac
+  zh: 28e7c4e29ad2e7a2
+/home-and-conversation-input-requirements/table-of-contents:
+  en: 8b4653cd349625a8
+  zh: 0eeb56764f39a781
+/home-and-conversation-input-requirements/interaction-and-acceptance:
+  en: 40ab15185208c507
+  zh: de100a95cd927255
+/home-and-conversation-input-requirements/data-ownership-and-open-questions:
+  en: 67ea18a5f5550433
+  zh: 16acd41343e279b8

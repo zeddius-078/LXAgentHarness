@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for window-navigation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/window-navigation.md
+/window-navigation-and-design-system-requirements:
+  en: 239488c5c8bd6a6c
+  zh: 71392eb54f8513ef
+/window-navigation-and-design-system-requirements/summary:
+  en: b794b731e981e69f
+  zh: a8367a263eae23a0
+/window-navigation-and-design-system-requirements/table-of-contents:
+  en: c087f4281b4c500d
+  zh: 972ef20ee9d4b1cf
+/window-navigation-and-design-system-requirements/custom-ui-and-runtime-capabilities:
+  en: 61c04c1dbdd0e792
+  zh: cc0edf72eb0aebd5
+/window-navigation-and-design-system-requirements/presentation-and-business-ownership:
+  en: 04161a12aa469c6a
+  zh: 7715497e08efecd6
+/window-navigation-and-design-system-requirements/interaction-and-acceptance:
+  en: 659fff1730639048
+  zh: dd7513257d8b0c52
+/window-navigation-and-design-system-requirements/data-ownership-and-open-questions:
+  en: 2f95a10d1996f22a
+  zh: e2779f113c963d7b

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for progress.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/project/progress.md
+/workspace-project-progress:
+  en: 10a161215371529e
+  zh: 48f0bb03ececeb1f
+/workspace-project-progress/summary:
+  en: 8cb7038f60571ee9
+  zh: 9ae503160362f68c
+/workspace-project-progress/table-of-contents:
+  en: 3150b553ac9ad094
+  zh: 26a30b011c61f982
+/workspace-project-progress/delivery-status:
+  en: 55c9f1f641a72710
+  zh: 41a22c979f7ab7b0
+/workspace-project-progress/next-review:
+  en: fe840fb2acc72711
+  zh: 61f1590e10d0c75a

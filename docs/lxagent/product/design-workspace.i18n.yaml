@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for design-workspace.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/design-workspace.md
+/design-workspace-requirements:
+  en: 7a63d74d96f41550
+  zh: 4021ceed894fc472
+/design-workspace-requirements/summary:
+  en: f278b3f9b5f27dee
+  zh: 93727e244e4d4aab
+/design-workspace-requirements/table-of-contents:
+  en: b1efd119f28e896c
+  zh: 611b0391332c5ac7
+/design-workspace-requirements/module-requirements:
+  en: 8d29648e467624af
+  zh: 187fb714b8f18b05
+/design-workspace-requirements/architecture-review:
+  en: 24bd719594a31053
+  zh: 1bbfb3c8bf206f80
+/design-workspace-requirements/architecture-review/joint-acceptance:
+  en: 3e68d01afd0d67eb
+  zh: bcdb9ca61ae0d67d
+/design-workspace-requirements/window-and-navigation:
+  en: b02e30f45fa46f44
+  zh: 81d262fa94f4d5d0
+/design-workspace-requirements/settings-mode-and-planned-modules:
+  en: ffc4f0de5ae5e88d
+  zh: b87e8734c2520175
+/design-workspace-requirements/projects-tasks-and-conversations:
+  en: ab508431d0833263
+  zh: ab275f9641823a26
+/design-workspace-requirements/projects-tasks-and-conversations/conversation-folders:
+  en: 4103a823d43efe1a
+  zh: a21b47212e572f9c
+/design-workspace-requirements/projects-tasks-and-conversations/task-status:
+  en: df55d525de6889e4
+  zh: 2f2275565fa17d0e
+/design-workspace-requirements/knowledge-and-tools:
+  en: af9f34016be8d05c
+  zh: 18dc3195bdb8562c
+/design-workspace-requirements/local-data-and-migration:
+  en: 3fafbf66c36905fb
+  zh: 09f1b709a475b5da
+/design-workspace-requirements/implementation-options-and-review:
+  en: cefdc39786815350
+  zh: 0219ad8d0ca1724f

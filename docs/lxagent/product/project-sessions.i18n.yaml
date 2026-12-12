@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for project-sessions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/product/project-sessions.md
+/projects-and-conversation-folders-requirements:
+  en: 7471d41ba7e6a4e5
+  zh: e1ec620342cbda53
+/projects-and-conversation-folders-requirements/summary:
+  en: 79a564ad2bc19905
+  zh: 07232353f1b9f4a3
+/projects-and-conversation-folders-requirements/table-of-contents:
+  en: 9458dced9e27daef
+  zh: 3e085c321188abf5
+/projects-and-conversation-folders-requirements/projects-tasks-and-conversations:
+  en: 4cc3e6ddf29e6c18
+  zh: f23bd3d61d4b21e2
+/projects-and-conversation-folders-requirements/task-creation-and-selection:
+  en: 6c70967f2dc85b06
+  zh: e56325616c0e6f33
+/projects-and-conversation-folders-requirements/dsh-capabilities-and-directory-constraints:
+  en: 37794e93ad499e27
+  zh: 8f0ea2c8572d0e9c
+/projects-and-conversation-folders-requirements/project-service:
+  en: 2605eed255fca4b8
+  zh: 5137c0b9ff251c5e
+/projects-and-conversation-folders-requirements/interaction-and-acceptance:
+  en: 14a611defd87a710
+  zh: 097e6336dccc8cb5
+/projects-and-conversation-folders-requirements/data-ownership-and-open-questions:
+  en: 38b89152184e1816
+  zh: ee42f18ef6b13181

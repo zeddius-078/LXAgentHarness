@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for directory-management.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/lxagent/project/directory-management.md
+/directory-management-and-build-handoff:
+  en: dcd6f0d9fa115fd5
+  zh: 83e6ddf6e8f6c53b
+/directory-management-and-build-handoff/summary:
+  en: d3cafb318ce20556
+  zh: 6227cb50cbac52fe
+/directory-management-and-build-handoff/table-of-contents:
+  en: 6b3cbce84ac8c1ed
+  zh: 92ace700534582e9
+/directory-management-and-build-handoff/directory-ownership:
+  en: 569dd296561954ba
+  zh: cca1dc545e8290c8
+/directory-management-and-build-handoff/allowed-dependencies:
+  en: aaaf041be7be00e5
+  zh: 5debf14a85a5ff6b
+/directory-management-and-build-handoff/local-isolation-and-relocation:
+  en: c6692734d2036f5b
+  zh: b41b217aebdb8225
+/directory-management-and-build-handoff/handoff-and-diagnosis:
+  en: b73f28e0d870ad44
+  zh: 87d50e9b7651c61f
